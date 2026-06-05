@@ -113,20 +113,20 @@ body {
 
 /* SERVICIOS */
 .servicios {
-  text-align: center;
-  padding: 40px 0;
+  /* text-align: center; */
+  padding: 40px;
 }
 
 .cajas {
-  display: flex;
-  justify-content: center;
+  
+  /* justify-content: center; */
   gap: 30px;
-  flex-wrap: wrap;
+  /* flex-wrap: wrap; */
   padding: 10px 0;
 }
 
 .caja {
-  width: 260px;
+  /* width: 90%; */
   box-shadow: 0 6px 12px black;
   border-radius: 10px;
   padding: 18px;
@@ -134,8 +134,8 @@ body {
 }
 
 .caja img {
-  width: 100%;
-  height: 150px;
+  /* width: 100%; */
+  /* height: 150px; */
   object-fit: cover;
   border-radius: 10px;
 }
@@ -196,7 +196,7 @@ body {
 }
 
 .form {
-  width: 360px;
+  width: 80%;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -245,3 +245,80 @@ body {
 .footer img {
   width: 34px;
 }
+.boton-menu {
+  display: none;
+  background-color: #ff2f86;
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+/* @media (max-width: 700px) {
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .izquierda {
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .boton-menu {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .menu a {
+    background-color: white;
+    color: blue;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .menu.activo {
+    display: flex;
+  }
+
+  .telefono {
+    margin-top: 10px;
+  }
+
+  .hero-caja {
+    position: static;
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .cajas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sobre {
+    flex-direction: column;
+  }
+
+  .contacto-cajas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+} */
